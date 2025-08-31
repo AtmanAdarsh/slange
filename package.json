@@ -1,0 +1,13 @@
+{
+  "name": "slange",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:web": "npm --workspace apps/frontend run dev",
+    "build:web": "npm --workspace apps/frontend run build",
+    "start:web": "npm --workspace apps/frontend run start",
+    "dev:api": "npm --workspace apps/api run dev",
+    "build:api": "npm --workspace apps/api run build",
+    "start:api": "npm --workspace apps/api run start"
+  }
+}
